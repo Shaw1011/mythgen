@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title description">
+<title id="title">Default mythgen simulation results</title>
+<desc id="description">Three line charts showing belief clusters, largest cluster share, and mean pairwise distance over 800 simulation steps.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09111f"/><stop offset="1" stop-color="#14213d"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity="0.035"/></pattern>
+</defs>
+<rect width="1200" height="600" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="600" rx="24" fill="url(#grid)"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<text x="50" y="62" fill="#f8fafc" font-size="30" font-weight="700">Fragmentation → consolidation</text>
+<text x="50" y="96" fill="#94a3b8" font-size="16">200 agents · seed 42 · 800 synchronous steps · verified release output</text>
+<rect x="1000" y="43" width="150" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.1" stroke="#2dd4bf" stroke-opacity="0.35"/>
+<text x="1075" y="64" fill="#5eead4" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">VERIFIED DATA</text>
+<rect x="50" y="135" width="360" height="370" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65"/>
+<text x="72" y="169" fill="#e2e8f0" font-size="16" font-weight="650">Belief clusters</text>
+<text x="388" y="169" fill="#5eead4" font-size="16" font-weight="700" text-anchor="end">27 → 7</text>
+<line x1="98" y1="437.00" x2="388" y2="437.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="88" y="441.00" fill="#64748b" font-size="11" text-anchor="end">0</text>
+<line x1="98" y1="363.67" x2="388" y2="363.67" stroke="#475569" stroke-opacity="0.38"/>
+<text x="88" y="367.67" fill="#64748b" font-size="11" text-anchor="end">10</text>
+<line x1="98" y1="290.33" x2="388" y2="290.33" stroke="#475569" stroke-opacity="0.38"/>
+<text x="88" y="294.33" fill="#64748b" font-size="11" text-anchor="end">20</text>
+<line x1="98" y1="217.00" x2="388" y2="217.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="88" y="221.00" fill="#64748b" font-size="11" text-anchor="end">30</text>
+<text x="98.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">0</text>
+<text x="243.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">400</text>
+<text x="388.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">800</text>
+<polygon points="98.00,239.00 107.06,341.67 116.12,356.33 125.19,371.00 134.25,378.33 143.31,378.33 152.38,378.33 161.44,378.33 170.50,378.33 179.56,371.00 188.62,378.33 197.69,363.67 206.75,378.33 215.81,378.33 224.88,371.00 233.94,371.00 243.00,371.00 252.06,371.00 261.12,371.00 270.19,371.00 279.25,371.00 288.31,385.67 297.38,385.67 306.44,385.67 315.50,385.67 324.56,378.33 333.62,378.33 342.69,378.33 351.75,385.67 360.81,385.67 369.88,385.67 378.94,385.67 388.00,385.67 388.00,437.00 98.00,437.00" fill="#5eead4" fill-opacity="0.07"/>
+<polyline points="98.00,239.00 107.06,341.67 116.12,356.33 125.19,371.00 134.25,378.33 143.31,378.33 152.38,378.33 161.44,378.33 170.50,378.33 179.56,371.00 188.62,378.33 197.69,363.67 206.75,378.33 215.81,378.33 224.88,371.00 233.94,371.00 243.00,371.00 252.06,371.00 261.12,371.00 270.19,371.00 279.25,371.00 288.31,385.67 297.38,385.67 306.44,385.67 315.50,385.67 324.56,378.33 333.62,378.33 342.69,378.33 351.75,385.67 360.81,385.67 369.88,385.67 378.94,385.67 388.00,385.67" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="98.00" cy="239.00" r="5" fill="#0f172a" stroke="#5eead4" stroke-width="3"/>
+<circle cx="388.00" cy="385.67" r="5" fill="#5eead4" stroke="#f8fafc" stroke-width="2"/>
+<text x="243.0" y="483" fill="#64748b" font-size="11" text-anchor="middle" letter-spacing="1">SIMULATION STEP</text>
+<rect x="435" y="135" width="360" height="370" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65"/>
+<text x="457" y="169" fill="#e2e8f0" font-size="16" font-weight="650">Largest cluster share</text>
+<text x="773" y="169" fill="#a78bfa" font-size="16" font-weight="700" text-anchor="end">7% → 93%</text>
+<line x1="483" y1="437.00" x2="773" y2="437.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="473" y="441.00" fill="#64748b" font-size="11" text-anchor="end">0%</text>
+<line x1="483" y1="382.00" x2="773" y2="382.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="473" y="386.00" fill="#64748b" font-size="11" text-anchor="end">25%</text>
+<line x1="483" y1="327.00" x2="773" y2="327.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="473" y="331.00" fill="#64748b" font-size="11" text-anchor="end">50%</text>
+<line x1="483" y1="272.00" x2="773" y2="272.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="473" y="276.00" fill="#64748b" font-size="11" text-anchor="end">75%</text>
+<line x1="483" y1="217.00" x2="773" y2="217.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="473" y="221.00" fill="#64748b" font-size="11" text-anchor="end">100%</text>
+<text x="483.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">0</text>
+<text x="628.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">400</text>
+<text x="773.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">800</text>
+<polygon points="483.00,421.60 492.06,362.20 501.12,286.30 510.19,250.00 519.25,245.60 528.31,245.60 537.38,245.60 546.44,245.60 555.50,245.60 564.56,245.60 573.62,245.60 582.69,266.50 591.75,240.10 600.81,240.10 609.88,240.10 618.94,240.10 628.00,240.10 637.06,240.10 646.12,236.80 655.19,235.70 664.25,235.70 673.31,233.50 682.38,233.50 691.44,233.50 700.50,233.50 709.56,233.50 718.62,233.50 727.69,233.50 736.75,233.50 745.81,233.50 754.88,233.50 763.94,232.40 773.00,232.40 773.00,437.00 483.00,437.00" fill="#a78bfa" fill-opacity="0.07"/>
+<polyline points="483.00,421.60 492.06,362.20 501.12,286.30 510.19,250.00 519.25,245.60 528.31,245.60 537.38,245.60 546.44,245.60 555.50,245.60 564.56,245.60 573.62,245.60 582.69,266.50 591.75,240.10 600.81,240.10 609.88,240.10 618.94,240.10 628.00,240.10 637.06,240.10 646.12,236.80 655.19,235.70 664.25,235.70 673.31,233.50 682.38,233.50 691.44,233.50 700.50,233.50 709.56,233.50 718.62,233.50 727.69,233.50 736.75,233.50 745.81,233.50 754.88,233.50 763.94,232.40 773.00,232.40" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="483.00" cy="421.60" r="5" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="773.00" cy="232.40" r="5" fill="#a78bfa" stroke="#f8fafc" stroke-width="2"/>
+<text x="628.0" y="483" fill="#64748b" font-size="11" text-anchor="middle" letter-spacing="1">SIMULATION STEP</text>
+<rect x="820" y="135" width="360" height="370" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65"/>
+<text x="842" y="169" fill="#e2e8f0" font-size="16" font-weight="650">Mean pairwise distance</text>
+<text x="1158" y="169" fill="#fbbf24" font-size="16" font-weight="700" text-anchor="end">1.314 → 0.330</text>
+<line x1="868" y1="437.00" x2="1158" y2="437.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="858" y="441.00" fill="#64748b" font-size="11" text-anchor="end">0.0</text>
+<line x1="868" y1="363.67" x2="1158" y2="363.67" stroke="#475569" stroke-opacity="0.38"/>
+<text x="858" y="367.67" fill="#64748b" font-size="11" text-anchor="end">0.5</text>
+<line x1="868" y1="290.33" x2="1158" y2="290.33" stroke="#475569" stroke-opacity="0.38"/>
+<text x="858" y="294.33" fill="#64748b" font-size="11" text-anchor="end">1.0</text>
+<line x1="868" y1="217.00" x2="1158" y2="217.00" stroke="#475569" stroke-opacity="0.38"/>
+<text x="858" y="221.00" fill="#64748b" font-size="11" text-anchor="end">1.5</text>
+<text x="868.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">0</text>
+<text x="1013.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">400</text>
+<text x="1158.00" y="462" fill="#64748b" font-size="11" text-anchor="middle">800</text>
+<polygon points="868.00,244.32 877.06,321.27 886.12,343.37 895.19,358.50 904.25,365.71 913.31,370.25 922.38,372.93 931.44,374.20 940.50,375.29 949.56,376.61 958.62,373.41 967.69,370.28 976.75,374.40 985.81,376.02 994.88,377.25 1003.94,378.71 1013.00,379.92 1022.06,380.87 1031.12,380.30 1040.19,386.04 1049.25,383.97 1058.31,385.86 1067.38,380.91 1076.44,383.08 1085.50,383.73 1094.56,384.24 1103.62,386.18 1112.69,387.55 1121.75,387.79 1130.81,390.42 1139.88,386.47 1148.94,386.83 1158.00,388.60 1158.00,437.00 868.00,437.00" fill="#fbbf24" fill-opacity="0.07"/>
+<polyline points="868.00,244.32 877.06,321.27 886.12,343.37 895.19,358.50 904.25,365.71 913.31,370.25 922.38,372.93 931.44,374.20 940.50,375.29 949.56,376.61 958.62,373.41 967.69,370.28 976.75,374.40 985.81,376.02 994.88,377.25 1003.94,378.71 1013.00,379.92 1022.06,380.87 1031.12,380.30 1040.19,386.04 1049.25,383.97 1058.31,385.86 1067.38,380.91 1076.44,383.08 1085.50,383.73 1094.56,384.24 1103.62,386.18 1112.69,387.55 1121.75,387.79 1130.81,390.42 1139.88,386.47 1148.94,386.83 1158.00,388.60" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="868.00" cy="244.32" r="5" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="1158.00" cy="388.60" r="5" fill="#fbbf24" stroke="#f8fafc" stroke-width="2"/>
+<text x="1013.0" y="483" fill="#64748b" font-size="11" text-anchor="middle" letter-spacing="1">SIMULATION STEP</text>
+<text x="50" y="558" fill="#94a3b8" font-size="13">Initial: 27 clusters, 7% largest. Final: 7 clusters, 93% largest. Exact all-pairs distance; no sampling.</text>
+<text x="1150" y="558" fill="#64748b" font-size="12" text-anchor="end">mythgen v0.1.0</text>
+</g></svg>

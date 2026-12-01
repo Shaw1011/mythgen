@@ -1,0 +1,19 @@
+[package]
+name = "mythgen"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic agent-based belief-dynamics experiments"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/mythgen"
+repository = "https://github.com/Shaw1011/mythgen"
+keywords = ["agent-based-model", "simulation", "opinion-dynamics", "cultural-evolution"]
+categories = ["science", "simulation"]
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+serde = { version = "1", features = ["derive"] }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+csv = "1"

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">mythgen — deterministic agent-based belief dynamics</title>
+  <desc id="description">A dark project banner with a colorful small-world network of agents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111f"/>
+      <stop offset="0.58" stop-color="#101a31"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="950" cy="174" r="240" fill="url(#glow)"/>
+  <path d="M660 56V304" stroke="#94a3b8" stroke-opacity="0.12"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="70" y="83" fill="#5eead4" font-size="14" font-weight="700" letter-spacing="3">RUST · AGENT-BASED SIMULATION</text>
+    <text x="66" y="174" fill="#f8fafc" font-size="78" font-weight="750" letter-spacing="-3">myth<tspan fill="url(#wordmark)">gen</tspan></text>
+    <text x="70" y="224" fill="#e2e8f0" font-size="25" font-weight="500">From local interactions to collective beliefs.</text>
+    <text x="70" y="266" fill="#94a3b8" font-size="17">Deterministic simulation. Exact metrics. Reproducible experiments.</text>
+    <g transform="translate(70 294)" font-size="12" font-weight="650" letter-spacing="1.5">
+      <rect width="114" height="28" rx="14" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.35"/>
+      <text x="57" y="19" fill="#5eead4" text-anchor="middle">SIMULATE</text>
+      <rect x="126" width="114" height="28" rx="14" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35"/>
+      <text x="183" y="19" fill="#c4b5fd" text-anchor="middle">MEASURE</text>
+      <rect x="252" width="114" height="28" rx="14" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.3"/>
+      <text x="309" y="19" fill="#fcd34d" text-anchor="middle">REPRODUCE</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="2">
+      <path d="M930 60L1030 85L1080 160L1050 255L950 285L850 255L810 160L850 90Z"/>
+      <path d="M930 60L1050 255M1030 85L810 160M1080 160L850 255M850 90L950 285"/>
+    </g>
+    <g stroke="#5eead4" stroke-opacity="0.2" stroke-width="1.5">
+      <path d="M945 170L930 60M945 170L1030 85M945 170L1080 160M945 170L1050 255M945 170L950 285M945 170L850 255M945 170L810 160M945 170L850 90"/>
+    </g>
+  </g>
+
+  <g filter="url(#soft-glow)">
+    <circle cx="930" cy="60" r="11" fill="#5eead4"/>
+    <circle cx="1030" cy="85" r="11" fill="#a78bfa"/>
+    <circle cx="1080" cy="160" r="11" fill="#a78bfa"/>
+    <circle cx="1050" cy="255" r="11" fill="#fbbf24"/>
+    <circle cx="950" cy="285" r="11" fill="#5eead4"/>
+    <circle cx="850" cy="255" r="11" fill="#38bdf8"/>
+    <circle cx="810" cy="160" r="11" fill="#38bdf8"/>
+    <circle cx="850" cy="90" r="11" fill="#a78bfa"/>
+    <circle cx="945" cy="170" r="18" fill="#2dd4bf" stroke="#ccfbf1" stroke-width="3"/>
+  </g>
+  <circle cx="945" cy="170" r="31" fill="none" stroke="#5eead4" stroke-opacity="0.3"/>
+  <circle cx="945" cy="170" r="45" fill="none" stroke="#5eead4" stroke-opacity="0.12"/>
+</svg>
